@@ -1,0 +1,12 @@
+{
+  "name": "astra-pact",
+  "version": "11.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ASTRA PACT — phase 11 portable development export",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node scripts/run-tests.mjs"
+  }
+}
